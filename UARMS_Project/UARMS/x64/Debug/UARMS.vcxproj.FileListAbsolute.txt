@@ -1,5 +1,0 @@
-C:\Users\joena\Desktop\UARMS_Project\UARMS_Project\UARMS\x64\Debug\UARMS.vcxproj.AssemblyReference.cache
-C:\Users\joena\Desktop\UARMS_Project\UARMS_Project\UARMS\x64\Debug\UARMS.vcxproj.Up2Date
-C:\Users\joena\Desktop\UARMS_Project\UARMS_Project\x64\Debug\UARMS.exe.config
-C:\Users\joena\Desktop\UARMS_Project\UARMS_Project\UARMS\x64\Debug\UARMS.vcxproj.SuggestedBindingRedirects.cache
-C:\Users\joena\Desktop\UARMS_Project\UARMS_Project\UARMS\x64\Debug\UARMS.exe.config

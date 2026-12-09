@@ -1,0 +1,21 @@
+{
+    "Version": "1.2",
+    "Data": {
+        "Source": "c:\\users\\joena\\desktop\\uarms_project\\uarms_project\\uarms\\src\\frmmain.h",
+        "ProvidedModule": "",
+        "Includes": [
+            "c:\\users\\joena\\desktop\\uarms_project\\uarms_project\\uarms\\src\\frmlogin.h",
+            "c:\\users\\joena\\desktop\\uarms_project\\uarms_project\\uarms\\src\\ui.h",
+            "c:\\users\\joena\\desktop\\uarms_project\\uarms_project\\uarms\\src\\core.h",
+            "c:\\users\\joena\\desktop\\uarms_project\\uarms_project\\uarms\\src\\frmsetup.h",
+            "c:\\users\\joena\\desktop\\uarms_project\\uarms_project\\uarms\\src\\baseforms.h",
+            "c:\\users\\joena\\desktop\\uarms_project\\uarms_project\\uarms\\src\\frmpeople.h",
+            "c:\\users\\joena\\desktop\\uarms_project\\uarms_project\\uarms\\src\\repositories.h",
+            "c:\\users\\joena\\desktop\\uarms_project\\uarms_project\\uarms\\src\\models.h",
+            "c:\\users\\joena\\desktop\\uarms_project\\uarms_project\\uarms\\src\\frmacademic.h",
+            "c:\\users\\joena\\desktop\\uarms_project\\uarms_project\\uarms\\src\\frmreports.h"
+        ],
+        "ImportedModules": [],
+        "ImportedHeaderUnits": []
+    }
+}

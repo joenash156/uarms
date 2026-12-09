@@ -1,0 +1,24 @@
+﻿  mainProgram.cpp
+C:\Users\joena\Desktop\UARMS_Project\UARMS\src\frmReports.h(112,25): warning C4965: implicit box of integer 0; use nullptr or explicit cast
+  (compiling source file 'mainProgram.cpp')
+  
+  .NETFramework,Version=v4.7.2.AssemblyAttributes.cpp
+  Generating Code...
+  mainProgram.obj : MSIL module encountered; incremental linking is disabled for MSIL; performing full link
+  UARMS.vcxproj -> C:\Users\joena\Desktop\UARMS_Project\x64\Debug\UARMS.exe
+  C:\Users\joena\Desktop\UARMS_Project\UARMS\lib\BouncyCastle.Cryptography.dll
+  C:\Users\joena\Desktop\UARMS_Project\UARMS\lib\Google.Protobuf.dll
+  C:\Users\joena\Desktop\UARMS_Project\UARMS\lib\K4os.Compression.LZ4.dll
+  C:\Users\joena\Desktop\UARMS_Project\UARMS\lib\K4os.Compression.LZ4.Streams.dll
+  C:\Users\joena\Desktop\UARMS_Project\UARMS\lib\K4os.Hash.xxHash.dll
+  C:\Users\joena\Desktop\UARMS_Project\UARMS\lib\Microsoft.Bcl.AsyncInterfaces.dll
+  C:\Users\joena\Desktop\UARMS_Project\UARMS\lib\mysql.data.dll
+  C:\Users\joena\Desktop\UARMS_Project\UARMS\lib\System.Buffers.dll
+  C:\Users\joena\Desktop\UARMS_Project\UARMS\lib\System.Configuration.ConfigurationManager.dll
+  C:\Users\joena\Desktop\UARMS_Project\UARMS\lib\System.IO.Pipelines.dll
+  C:\Users\joena\Desktop\UARMS_Project\UARMS\lib\System.Memory.dll
+  C:\Users\joena\Desktop\UARMS_Project\UARMS\lib\System.Numerics.Vectors.dll
+  C:\Users\joena\Desktop\UARMS_Project\UARMS\lib\System.Runtime.CompilerServices.Unsafe.dll
+  C:\Users\joena\Desktop\UARMS_Project\UARMS\lib\System.Threading.Tasks.Extensions.dll
+  C:\Users\joena\Desktop\UARMS_Project\UARMS\lib\ZstdSharp.dll
+         15 file(s) copied.

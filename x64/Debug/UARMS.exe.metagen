@@ -1,0 +1,362 @@
+ImageRuntimeVersion: v4.0.30319
+Assembly UARMS, Version=0.0.*, Culture=Invariant Language (Invariant Country): 
+	hash=SHA1, flags=PublicKey
+Assembly mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089: 
+	hash=None, flags=None
+Assembly MySql.Data, Version=9.7.0.0, Culture=neutral, PublicKeyToken=c5687fc88969c44d: 
+	hash=None, flags=None
+Assembly System.Data, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089: 
+	hash=None, flags=None
+Assembly System, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089: 
+	hash=None, flags=None
+Assembly System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a: 
+	hash=None, flags=None
+Assembly System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089: 
+	hash=None, flags=None
+Assembly System.Xml, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089: 
+	hash=None, flags=None
+Class UARMS.Config: AutoLayout, AnsiClass, Class, Public, Abstract, Sealed, BeforeFieldInit
+  Fields:
+    System.String Host = localhost : Public, Static, Literal, HasDefault
+    Int32 Port = 3306 : Public, Static, Literal, HasDefault
+    System.String DbUser = root : Public, Static, Literal, HasDefault
+    System.String DbPassword = 1234 : Public, Static, Literal, HasDefault
+    System.String DbName = uarms : Public, Static, Literal, HasDefault
+    Int32 MaxFailedLogins = 5 : Public, Static, Literal, HasDefault
+  Methods:
+    ConnectionString(): PrivateScope, Public, Static, HideBySig
+Class UARMS.AuthUser: AutoLayout, AnsiClass, Class, Public, BeforeFieldInit
+    Void .ctor(): PrivateScope, Public, HideBySig, SpecialName, RTSpecialName
+  Properties:
+    System.String RoleName 'get ' : 
+    Boolean IsStudent 'get ' : 
+    Boolean IsFaculty 'get ' : 
+    Boolean IsAdmin 'get ' : 
+    System.String FullName 'get ' : 
+    UARMS.RoleType Role 'get set' : 
+    System.String Email 'get set' : 
+    System.String LastName 'get set' : 
+    System.String FirstName 'get set' : 
+    Int32 PersonId 'get set' : 
+    Int32 UserId 'get set' : 
+  Methods:
+    get_UserId(): PrivateScope, Public, HideBySig, SpecialName
+    set_UserId(Int32): PrivateScope, Public, HideBySig, SpecialName
+    get_PersonId(): PrivateScope, Public, HideBySig, SpecialName
+    set_PersonId(Int32): PrivateScope, Public, HideBySig, SpecialName
+    get_FirstName(): PrivateScope, Public, HideBySig, SpecialName
+    set_FirstName(String): PrivateScope, Public, HideBySig, SpecialName
+    get_LastName(): PrivateScope, Public, HideBySig, SpecialName
+    set_LastName(String): PrivateScope, Public, HideBySig, SpecialName
+    get_Email(): PrivateScope, Public, HideBySig, SpecialName
+    set_Email(String): PrivateScope, Public, HideBySig, SpecialName
+    get_Role(): PrivateScope, Public, HideBySig, SpecialName
+    set_Role(RoleType): PrivateScope, Public, HideBySig, SpecialName
+    get_FullName(): PrivateScope, Public, HideBySig, SpecialName
+    get_IsAdmin(): PrivateScope, Public, HideBySig, SpecialName
+    get_IsFaculty(): PrivateScope, Public, HideBySig, SpecialName
+    get_IsStudent(): PrivateScope, Public, HideBySig, SpecialName
+    get_RoleName(): PrivateScope, Public, HideBySig, SpecialName
+Class UARMS.Db: AutoLayout, AnsiClass, Class, Public, Abstract, Sealed, BeforeFieldInit
+  Methods:
+    Open(): PrivateScope, Public, Static, HideBySig
+    Bind(MySqlCommand, Object[]): PrivateScope, Public, Static, HideBySig
+    Row(DataTable, Int32): PrivateScope, Public, Static, HideBySig
+    Query(String, Object[]): PrivateScope, Public, Static, HideBySig
+    Query(String): PrivateScope, Public, Static, HideBySig
+    Scalar(String, Object[]): PrivateScope, Public, Static, HideBySig
+    Exec(String, Object[]): PrivateScope, Public, Static, HideBySig
+    Exec(String): PrivateScope, Public, Static, HideBySig
+Class UARMS.DbTransaction: AutoLayout, AnsiClass, Class, Public, BeforeFieldInit
+    Void .ctor(): PrivateScope, Public, HideBySig, SpecialName, RTSpecialName
+  Methods:
+    Exec(String, Object[]): PrivateScope, Public, HideBySig
+    Commit(): PrivateScope, Public, HideBySig
+    Rollback(): PrivateScope, Public, HideBySig
+Class UARMS.PasswordHasher: AutoLayout, AnsiClass, Class, Public, Abstract, Sealed, BeforeFieldInit
+  Methods:
+    NewSalt(): PrivateScope, Public, Static, HideBySig
+    Hash(String, String): PrivateScope, Public, Static, HideBySig
+    IsStrong(String): PrivateScope, Public, Static, HideBySig
+Class UARMS.Audit: AutoLayout, AnsiClass, Class, Public, Abstract, Sealed, BeforeFieldInit
+  Methods:
+    Write(Int32, String, String): PrivateScope, Public, Static, HideBySig
+    Log(AuthUser, String, String): PrivateScope, Public, Static, HideBySig
+Class UARMS.AuthService: AutoLayout, AnsiClass, Class, Public, Abstract, Sealed, BeforeFieldInit
+  Methods:
+    Login(String, String, String&): PrivateScope, Public, Static, HideBySig
+    ChangePassword(Int32, String, String): PrivateScope, Public, Static, HideBySig
+Class UARMS.Ui: AutoLayout, AnsiClass, Class, Public, Abstract, Sealed, BeforeFieldInit
+  Methods:
+    Accent(): PrivateScope, Public, Static, HideBySig
+    AccentHover(): PrivateScope, Public, Static, HideBySig
+    Sidebar(): PrivateScope, Public, Static, HideBySig
+    Back(): PrivateScope, Public, Static, HideBySig
+    Ink(): PrivateScope, Public, Static, HideBySig
+    Muted(): PrivateScope, Public, Static, HideBySig
+    Line(): PrivateScope, Public, Static, HideBySig
+    Green(): PrivateScope, Public, Static, HideBySig
+    Blue(): PrivateScope, Public, Static, HideBySig
+    Amber(): PrivateScope, Public, Static, HideBySig
+    Fnt(Single, Boolean(HasFieldMarshal)): PrivateScope, Public, Static, HideBySig
+    Sz(Int32, Int32): PrivateScope, Public, Static, HideBySig
+    Pt(Int32, Int32): PrivateScope, Public, Static, HideBySig
+    Pad(Int32): PrivateScope, Public, Static, HideBySig
+    Pad(Int32, Int32, Int32, Int32): PrivateScope, Public, Static, HideBySig
+    Card(): PrivateScope, Public, Static, HideBySig
+    MakeLabel(String, Single, Boolean(HasFieldMarshal), Color): PrivateScope, Public, Static, HideBySig
+    FieldLabel(String): PrivateScope, Public, Static, HideBySig
+    MakeTextBox(Int32): PrivateScope, Public, Static, HideBySig
+    ApplyIcon(Form): PrivateScope, Public, Static, HideBySig
+    MakeCombo(Int32): PrivateScope, Public, Static, HideBySig
+    MakeDate(Int32): PrivateScope, Public, Static, HideBySig
+    MakeButton(String, Boolean(HasFieldMarshal), Int32): PrivateScope, Public, Static, HideBySig
+    StyleGrid(DataGridView): PrivateScope, Public, Static, HideBySig
+    BindGrid(DataGridView, DataTable): PrivateScope, Public, Static, HideBySig
+    Prettify(String): PrivateScope, Public, Static, HideBySig
+    Str(Object): PrivateScope, Public, Static, HideBySig
+    Money(Object): PrivateScope, Public, Static, HideBySig
+    ScalarStr(String, Object[]): PrivateScope, Public, Static, HideBySig
+    CurrentAcademicYear(): PrivateScope, Public, Static, HideBySig
+    IsAcademicYear(String): PrivateScope, Public, Static, HideBySig
+    LoadCombo(ComboBox, DataTable): PrivateScope, Public, Static, HideBySig
+    SelectedId(ComboBox): PrivateScope, Public, Static, HideBySig
+    SelectById(ComboBox, Int32): PrivateScope, Public, Static, HideBySig
+    StudentIdByNumber(String): PrivateScope, Public, Static, HideBySig
+    Info(String): PrivateScope, Public, Static, HideBySig
+    Warn(String): PrivateScope, Public, Static, HideBySig
+    Error(String): PrivateScope, Public, Static, HideBySig
+    Confirm(String): PrivateScope, Public, Static, HideBySig
+    DbError(Exception): PrivateScope, Public, Static, HideBySig
+    CsvCell(String): PrivateScope, Public, Static, HideBySig
+    ExportGridCsv(DataGridView, String): PrivateScope, Public, Static, HideBySig
+Class UARMS.frmLogin: AutoLayout, AnsiClass, Class, Public, BeforeFieldInit
+  :System.Windows.Forms.Form
+    Void .ctor(): PrivateScope, Public, HideBySig, SpecialName, RTSpecialName
+  Properties:
+    UARMS.AuthUser User 'get ' : 
+  Methods:
+    get_User(): PrivateScope, Public, HideBySig, SpecialName
+Class UARMS.frmChangePassword: AutoLayout, AnsiClass, Class, Public, BeforeFieldInit
+  :System.Windows.Forms.Form
+    Void .ctor(UARMS.AuthUser): PrivateScope, Public, HideBySig, SpecialName, RTSpecialName
+Class UARMS.CrudForm: AutoLayout, AnsiClass, Class, Public, Abstract, BeforeFieldInit
+  :System.Windows.Forms.Form
+Class UARMS.ReportForm: AutoLayout, AnsiClass, Class, Public, Abstract, BeforeFieldInit
+  :System.Windows.Forms.Form
+Class UARMS.frmDepartment: AutoLayout, AnsiClass, Class, Public, BeforeFieldInit
+  :UARMS.CrudForm
+    Void .ctor(UARMS.AuthUser): PrivateScope, Public, HideBySig, SpecialName, RTSpecialName
+Class UARMS.frmProgramme: AutoLayout, AnsiClass, Class, Public, BeforeFieldInit
+  :UARMS.CrudForm
+    Void .ctor(UARMS.AuthUser): PrivateScope, Public, HideBySig, SpecialName, RTSpecialName
+Class UARMS.frmCourse: AutoLayout, AnsiClass, Class, Public, BeforeFieldInit
+  :UARMS.CrudForm
+    Void .ctor(UARMS.AuthUser): PrivateScope, Public, HideBySig, SpecialName, RTSpecialName
+Class UARMS.frmCourseAssignment: AutoLayout, AnsiClass, Class, Public, BeforeFieldInit
+  :UARMS.CrudForm
+    Void .ctor(UARMS.AuthUser): PrivateScope, Public, HideBySig, SpecialName, RTSpecialName
+Interface UARMS.IValidatable: AutoLayout, AnsiClass, Class, Public, ClassSemanticsMask, Abstract, BeforeFieldInit
+  Methods:
+    Validate(): PrivateScope, Public, Virtual, HideBySig, VtableLayoutMask, Abstract
+Class UARMS.Person: AutoLayout, AnsiClass, Class, Public, Abstract, BeforeFieldInit
+    Void .ctor(): PrivateScope, Public, HideBySig, SpecialName, RTSpecialName
+  Interfaces:
+    UARMS.IValidatable
+  Properties:
+    System.String FullName 'get ' : 
+    System.String Address 'get set' : 
+    System.String Phone 'get set' : 
+    System.String Email 'get set' : 
+    System.String Nationality 'get set' : 
+    System.DateTime DateOfBirth 'get set' : 
+    System.String Gender 'get set' : 
+    System.String OtherNames 'get set' : 
+    System.String LastName 'get set' : 
+    System.String FirstName 'get set' : 
+    Int32 Id   'get set' : 
+  Methods:
+    get_Id(): PrivateScope, Public, HideBySig, SpecialName
+    set_Id(Int32): PrivateScope, Public, HideBySig, SpecialName
+    get_FirstName(): PrivateScope, Public, HideBySig, SpecialName
+    set_FirstName(String): PrivateScope, Public, HideBySig, SpecialName
+    get_LastName(): PrivateScope, Public, HideBySig, SpecialName
+    set_LastName(String): PrivateScope, Public, HideBySig, SpecialName
+    get_OtherNames(): PrivateScope, Public, HideBySig, SpecialName
+    set_OtherNames(String): PrivateScope, Public, HideBySig, SpecialName
+    get_Gender(): PrivateScope, Public, HideBySig, SpecialName
+    set_Gender(String): PrivateScope, Public, HideBySig, SpecialName
+    get_DateOfBirth(): PrivateScope, Public, HideBySig, SpecialName
+    set_DateOfBirth(DateTime): PrivateScope, Public, HideBySig, SpecialName
+    get_Nationality(): PrivateScope, Public, HideBySig, SpecialName
+    set_Nationality(String): PrivateScope, Public, HideBySig, SpecialName
+    get_Email(): PrivateScope, Public, HideBySig, SpecialName
+    set_Email(String): PrivateScope, Public, HideBySig, SpecialName
+    get_Phone(): PrivateScope, Public, HideBySig, SpecialName
+    set_Phone(String): PrivateScope, Public, HideBySig, SpecialName
+    get_Address(): PrivateScope, Public, HideBySig, SpecialName
+    set_Address(String): PrivateScope, Public, HideBySig, SpecialName
+    get_FullName(): PrivateScope, Public, HideBySig, SpecialName
+    GetRole(): PrivateScope, Public, Virtual, HideBySig, VtableLayoutMask, Abstract
+    GetRoleName(): PrivateScope, Public, Virtual, HideBySig, VtableLayoutMask, Abstract
+    GetIdentifier(): PrivateScope, Public, Virtual, HideBySig, VtableLayoutMask, Abstract
+    Validate(): PrivateScope, Public, Virtual, HideBySig, VtableLayoutMask
+    ToString(): PrivateScope, Public, Virtual, HideBySig
+Class UARMS.Student: AutoLayout, AnsiClass, Class, Public, BeforeFieldInit
+  :UARMS.Person
+    Void .ctor(): PrivateScope, Public, HideBySig, SpecialName, RTSpecialName
+  Properties:
+    System.String PreviousSchool 'get set' : 
+    System.String GuardianPhone 'get set' : 
+    System.String GuardianName 'get set' : 
+    System.String Status 'get set' : 
+    Int32 CurrentLevel 'get set' : 
+    Int32 EntryYear 'get set' : 
+    Int32 ProgrammeId 'get set' : 
+    System.String StudentNumber 'get set' : 
+  Methods:
+    get_StudentNumber(): PrivateScope, Public, HideBySig, SpecialName
+    set_StudentNumber(String): PrivateScope, Public, HideBySig, SpecialName
+    get_ProgrammeId(): PrivateScope, Public, HideBySig, SpecialName
+    set_ProgrammeId(Int32): PrivateScope, Public, HideBySig, SpecialName
+    get_EntryYear(): PrivateScope, Public, HideBySig, SpecialName
+    set_EntryYear(Int32): PrivateScope, Public, HideBySig, SpecialName
+    get_CurrentLevel(): PrivateScope, Public, HideBySig, SpecialName
+    set_CurrentLevel(Int32): PrivateScope, Public, HideBySig, SpecialName
+    get_Status(): PrivateScope, Public, HideBySig, SpecialName
+    set_Status(String): PrivateScope, Public, HideBySig, SpecialName
+    get_GuardianName(): PrivateScope, Public, HideBySig, SpecialName
+    set_GuardianName(String): PrivateScope, Public, HideBySig, SpecialName
+    get_GuardianPhone(): PrivateScope, Public, HideBySig, SpecialName
+    set_GuardianPhone(String): PrivateScope, Public, HideBySig, SpecialName
+    get_PreviousSchool(): PrivateScope, Public, HideBySig, SpecialName
+    set_PreviousSchool(String): PrivateScope, Public, HideBySig, SpecialName
+    GetRole(): PrivateScope, Public, Virtual, HideBySig
+    GetRoleName(): PrivateScope, Public, Virtual, HideBySig
+    GetIdentifier(): PrivateScope, Public, Virtual, HideBySig
+    Validate(): PrivateScope, Public, Virtual, HideBySig
+Class UARMS.Faculty: AutoLayout, AnsiClass, Class, Public, BeforeFieldInit
+  :UARMS.Person
+    Void .ctor(): PrivateScope, Public, HideBySig, SpecialName, RTSpecialName
+  Properties:
+    System.DateTime HireDate 'get set' : 
+    System.String Specialization 'get set' : 
+    System.String Qualification 'get set' : 
+    System.String AcademicRank 'get set' : 
+    Int32 DepartmentId 'get set' : 
+    System.String StaffNumber 'get set' : 
+  Methods:
+    get_StaffNumber(): PrivateScope, Public, HideBySig, SpecialName
+    set_StaffNumber(String): PrivateScope, Public, HideBySig, SpecialName
+    get_DepartmentId(): PrivateScope, Public, HideBySig, SpecialName
+    set_DepartmentId(Int32): PrivateScope, Public, HideBySig, SpecialName
+    get_AcademicRank(): PrivateScope, Public, HideBySig, SpecialName
+    set_AcademicRank(String): PrivateScope, Public, HideBySig, SpecialName
+    get_Qualification(): PrivateScope, Public, HideBySig, SpecialName
+    set_Qualification(String): PrivateScope, Public, HideBySig, SpecialName
+    get_Specialization(): PrivateScope, Public, HideBySig, SpecialName
+    set_Specialization(String): PrivateScope, Public, HideBySig, SpecialName
+    get_HireDate(): PrivateScope, Public, HideBySig, SpecialName
+    set_HireDate(DateTime): PrivateScope, Public, HideBySig, SpecialName
+    GetRole(): PrivateScope, Public, Virtual, HideBySig
+    GetRoleName(): PrivateScope, Public, Virtual, HideBySig
+    GetIdentifier(): PrivateScope, Public, Virtual, HideBySig
+    Validate(): PrivateScope, Public, Virtual, HideBySig
+Class UARMS.AdminStaff: AutoLayout, AnsiClass, Class, Public, BeforeFieldInit
+  :UARMS.Person
+    Void .ctor(): PrivateScope, Public, HideBySig, SpecialName, RTSpecialName
+  Properties:
+    System.String Office 'get set' : 
+    System.String Position 'get set' : 
+    System.String StaffNumber 'get set' : 
+  Methods:
+    get_StaffNumber(): PrivateScope, Public, HideBySig, SpecialName
+    set_StaffNumber(String): PrivateScope, Public, HideBySig, SpecialName
+    get_Position(): PrivateScope, Public, HideBySig, SpecialName
+    set_Position(String): PrivateScope, Public, HideBySig, SpecialName
+    get_Office(): PrivateScope, Public, HideBySig, SpecialName
+    set_Office(String): PrivateScope, Public, HideBySig, SpecialName
+    GetRole(): PrivateScope, Public, Virtual, HideBySig
+    GetRoleName(): PrivateScope, Public, Virtual, HideBySig
+    GetIdentifier(): PrivateScope, Public, Virtual, HideBySig
+    Validate(): PrivateScope, Public, Virtual, HideBySig
+Class UARMS.AccountService: AutoLayout, AnsiClass, Class, Public, Abstract, Sealed, BeforeFieldInit
+  Methods:
+    NewTempPassword(): PrivateScope, Public, Static, HideBySig
+    CreateAccount(DbTransaction, Int32, RoleType): PrivateScope, Public, Static, HideBySig
+    ResetPassword(Int32): PrivateScope, Public, Static, HideBySig
+Class UARMS.PersonDao: AutoLayout, AnsiClass, Class, Public, Abstract, Sealed, BeforeFieldInit
+  Fields:
+    System.String Cols = p.PersonID, p.FirstName, p.LastName, p.OtherNames, p.Gender, p.DateOfBirth, p.Nationality, p.Email, p.Phone, p.Address : Public, Static, Literal, HasDefault
+  Methods:
+    Insert(DbTransaction, Person): PrivateScope, Public, Static, HideBySig
+    Update(DbTransaction, Person): PrivateScope, Public, Static, HideBySig
+    Fill(Person, DataRow): PrivateScope, Public, Static, HideBySig
+    Delete(Int32): PrivateScope, Public, Static, HideBySig
+Class UARMS.StudentRepository: AutoLayout, AnsiClass, Class, Public, Abstract, Sealed, BeforeFieldInit
+  Methods:
+    Search(String): PrivateScope, Public, Static, HideBySig
+    GetById(Int32): PrivateScope, Public, Static, HideBySig
+    Insert(Student): PrivateScope, Public, Static, HideBySig
+    Update(Student): PrivateScope, Public, Static, HideBySig
+Class UARMS.FacultyRepository: AutoLayout, AnsiClass, Class, Public, Abstract, Sealed, BeforeFieldInit
+  Methods:
+    Search(String): PrivateScope, Public, Static, HideBySig
+    GetById(Int32): PrivateScope, Public, Static, HideBySig
+    Insert(Faculty): PrivateScope, Public, Static, HideBySig
+    Update(Faculty): PrivateScope, Public, Static, HideBySig
+Class UARMS.AdminRepository: AutoLayout, AnsiClass, Class, Public, Abstract, Sealed, BeforeFieldInit
+  Methods:
+    Search(String): PrivateScope, Public, Static, HideBySig
+    GetById(Int32): PrivateScope, Public, Static, HideBySig
+    Insert(AdminStaff): PrivateScope, Public, Static, HideBySig
+    Update(AdminStaff): PrivateScope, Public, Static, HideBySig
+Class UARMS.PersonForm: AutoLayout, AnsiClass, Class, Public, Abstract, BeforeFieldInit
+  :UARMS.CrudForm
+Class UARMS.frmStudent: AutoLayout, AnsiClass, Class, Public, BeforeFieldInit
+  :UARMS.PersonForm
+    Void .ctor(UARMS.AuthUser): PrivateScope, Public, HideBySig, SpecialName, RTSpecialName
+Class UARMS.frmFaculty: AutoLayout, AnsiClass, Class, Public, BeforeFieldInit
+  :UARMS.PersonForm
+    Void .ctor(UARMS.AuthUser): PrivateScope, Public, HideBySig, SpecialName, RTSpecialName
+Class UARMS.frmAdminStaff: AutoLayout, AnsiClass, Class, Public, BeforeFieldInit
+  :UARMS.PersonForm
+    Void .ctor(UARMS.AuthUser): PrivateScope, Public, HideBySig, SpecialName, RTSpecialName
+Class UARMS.frmUsers: AutoLayout, AnsiClass, Class, Public, BeforeFieldInit
+  :UARMS.CrudForm
+    Void .ctor(UARMS.AuthUser): PrivateScope, Public, HideBySig, SpecialName, RTSpecialName
+Class UARMS.frmRegistration: AutoLayout, AnsiClass, Class, Public, BeforeFieldInit
+  :UARMS.ReportForm
+    Void .ctor(UARMS.AuthUser): PrivateScope, Public, HideBySig, SpecialName, RTSpecialName
+Class UARMS.frmGrades: AutoLayout, AnsiClass, Class, Public, BeforeFieldInit
+  :UARMS.ReportForm
+    Void .ctor(UARMS.AuthUser): PrivateScope, Public, HideBySig, SpecialName, RTSpecialName
+Class UARMS.frmFees: AutoLayout, AnsiClass, Class, Public, BeforeFieldInit
+  :UARMS.CrudForm
+    Void .ctor(UARMS.AuthUser): PrivateScope, Public, HideBySig, SpecialName, RTSpecialName
+Class UARMS.frmTranscript: AutoLayout, AnsiClass, Class, Public, BeforeFieldInit
+  :UARMS.ReportForm
+    Void .ctor(UARMS.AuthUser): PrivateScope, Public, HideBySig, SpecialName, RTSpecialName
+Class UARMS.frmGraduatingList: AutoLayout, AnsiClass, Class, Public, BeforeFieldInit
+  :UARMS.ReportForm
+    Void .ctor(UARMS.AuthUser): PrivateScope, Public, HideBySig, SpecialName, RTSpecialName
+Class UARMS.frmAuditLog: AutoLayout, AnsiClass, Class, Public, BeforeFieldInit
+  :UARMS.ReportForm
+    Void .ctor(UARMS.AuthUser): PrivateScope, Public, HideBySig, SpecialName, RTSpecialName
+Class UARMS.frmDashboard: AutoLayout, AnsiClass, Class, Public, BeforeFieldInit
+  :System.Windows.Forms.Form
+    Void .ctor(UARMS.AuthUser): PrivateScope, Public, HideBySig, SpecialName, RTSpecialName
+Class UARMS.frmMain: AutoLayout, AnsiClass, Class, Public, BeforeFieldInit
+  :System.Windows.Forms.Form
+    Void .ctor(UARMS.AuthUser): PrivateScope, Public, HideBySig, SpecialName, RTSpecialName
+  Properties:
+    Boolean LoggedOut 'get ' : 
+  Methods:
+    get_LoggedOut(): PrivateScope, Public, HideBySig, SpecialName
+Struct UARMS.RoleType: AutoLayout, AnsiClass, Class, Public, Sealed, BeforeFieldInit
+  :System.Enum
+  Fields:
+    Int32 value__ : Public, SpecialName, RTSpecialName
+    UARMS.RoleType Admin = 1 : Public, Static, Literal, HasDefault
+    UARMS.RoleType Faculty = 2 : Public, Static, Literal, HasDefault
+    UARMS.RoleType Student = 3 : Public, Static, Literal, HasDefault
